@@ -1,0 +1,30 @@
+using System;
+
+namespace Homework
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Goblin goblin = new Goblin();
+            
+            goblin.Name = "Гриб";
+            goblin.Health = 30;
+            goblin.Damage = 5;
+            
+            goblin.Attack();
+        }
+    }
+
+    public class Goblin
+    {
+        public string Name;
+        public int Health;
+        public int Damage;
+
+        public void Attack()
+        {
+            Console.WriteLine("Гоблин " + Name + " атакует на " + Damage + " урона");
+        }
+    }
+}
